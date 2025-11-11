@@ -1,0 +1,86 @@
+/* Уменьшаем базовый шрифт */
+body {
+  font-size: 11pt;
+  line-height: 1.6;
+  color: #222;
+  background: white;
+  padding: 0;
+  margin: 0;
+}
+
+/* Контентная область без жирных отступов */
+.md-content {
+  max-width: 100%;
+  padding: 2rem 2.5rem;
+}
+
+/* Заголовки */
+h1, h2, h3, h4, h5 {
+  color: #111;
+  font-weight: 600;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+h1 {
+  font-size: 22pt;
+  page-break-before: always;
+}
+
+h2 {
+  font-size: 18pt;
+}
+
+h3 {
+  font-size: 16pt;
+}
+
+h4, h5 {
+  font-size: 14pt;
+}
+
+/* Разрывы страниц */
+h1, h2 {
+  page-break-after: avoid;
+}
+
+p, ul, ol {
+  orphans: 3;
+  widows: 3;
+  page-break-inside: avoid;
+}
+
+/* Кодовые блоки */
+pre, code {
+  background: #f6f6f6;
+  font-size: 10pt;
+  padding: 0.5em;
+  border-radius: 5px;
+  overflow-x: auto;
+}
+
+/* Таблицы */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1em 0;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 0.5em;
+  font-size: 10pt;
+}
+
+thead {
+  background: #f0f0f0;
+  font-weight: bold;
+}
+
+/* Убираем элементы навигации */
+.md-header,
+.md-footer,
+.md-sidebar,
+.md-search {
+  display: none !important;
+}

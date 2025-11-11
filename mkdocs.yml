@@ -1,0 +1,53 @@
+site_name: "ВМР Пользовательская документация"
+
+theme:
+  name: material  
+  highlightjs: true
+  features:
+    - navigation.expand
+  
+
+nav:  
+  - Главная: index.md
+  - Сервисы:
+    - Входящий сервис: service-in/index.md   
+  - FAQ: faq.md
+  
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+  - pymdownx.details     
+  - pymdownx.inlinehilite
+  - abbr
+  - pymdownx.snippets:
+      auto_append:
+        - .snippets/glossary.md
+      check_paths: True 
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.superfences:        
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:mermaid2.fence_mermaid_custom
+
+watch:
+  - .snippets
+
+plugins:
+  - search
+  - mermaid2   
+  - exporter:
+      formats:
+        pdf:
+          enabled: false
+          concurrency: 4
+          stylesheets:
+            - assets/styles/pdf.css
+          aggregator:
+            enabled: true
+            output: help_full.pdf        
+
+extra_css:
+  - extra.css
