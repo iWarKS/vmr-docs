@@ -1,7 +1,7 @@
 site_name: "ВМР Пользовательская документация"
 
 theme:
-  name: material  
+  name: material
   highlightjs: true
   features:
     - navigation.expand
@@ -38,7 +38,8 @@ watch:
 
 plugins:
   - search
-  - mermaid2   
+  - mermaid2
+  - include-markdown
   - exporter:
       formats:
         pdf:
@@ -50,5 +51,5 @@ plugins:
             enabled: true
             output: help_full.pdf        
 
-extra_css:
-  - extra.css
+#extra_css:
+#  - extra.css
